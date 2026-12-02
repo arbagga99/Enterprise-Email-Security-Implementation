@@ -1,254 +1,278 @@
 [
   {
-    "ts": "2026-11-30T19:58:14.456178",
-    "from": "it-support@fakecorp.com",
-    "subject": "Test message 0",
-    "rule": "MAL_ATTACH",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456191",
-    "from": "badguy@phish.com",
-    "subject": "Test message 1",
+    "ts": "2026-12-02T04:00:12.712933",
+    "from": "hr@payro1l.example",
+    "subject": "Test message 4",
     "rule": "BEC_LIKE",
     "action": "delivered",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456193",
+    "ts": "2026-12-02T04:00:12.712935",
     "from": "hr@payro1l.example",
-    "subject": "Test message 2",
-    "rule": "MAL_ATTACH",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456204",
-    "from": "badguy@phish.com",
-    "subject": "Test message 7",
-    "rule": "PHISH_URL",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456206",
-    "from": "trusted@partner.com",
-    "subject": "Test message 8",
+    "subject": "Test message 5",
     "rule": "BEC_LIKE",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456211",
-    "from": "badguy@phish.com",
-    "subject": "Test message 12",
-    "rule": "MAL_ATTACH",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456215",
-    "from": "trusted@partner.com",
-    "subject": "Test message 15",
+    "ts": "2026-12-02T04:00:12.712936",
+    "from": "it-support@fakecorp.com",
+    "subject": "Test message 6",
     "rule": "BEC_LIKE",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456218",
-    "from": "hr@payro1l.example",
-    "subject": "Test message 18",
+    "ts": "2026-12-02T04:00:12.712943",
+    "from": "trusted@partner.com",
+    "subject": "Test message 9",
+    "rule": "BEC_LIKE",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712944",
+    "from": "it-support@fakecorp.com",
+    "subject": "Test message 10",
+    "rule": "MAL_ATTACH",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712950",
+    "from": "it-support@fakecorp.com",
+    "subject": "Test message 16",
     "rule": "PHISH_URL",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456245",
+    "ts": "2026-12-02T04:00:12.712951",
+    "from": "badguy@phish.com",
+    "subject": "Test message 17",
+    "rule": "PHISH_URL",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712953",
     "from": "it-support@fakecorp.com",
     "subject": "Test message 19",
-    "rule": "PHISH_URL",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456250",
-    "from": "badguy@phish.com",
-    "subject": "Test message 21",
-    "rule": "MAL_ATTACH",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456252",
-    "from": "badguy@phish.com",
-    "subject": "Test message 23",
     "rule": "BEC_LIKE",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456255",
-    "from": "trusted@partner.com",
-    "subject": "Test message 25",
-    "rule": "PHISH_URL",
+    "ts": "2026-12-02T04:00:12.712955",
+    "from": "badguy@phish.com",
+    "subject": "Test message 21",
+    "rule": "BEC_LIKE",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456257",
-    "from": "badguy@phish.com",
-    "subject": "Test message 26",
+    "ts": "2026-12-02T04:00:12.712957",
+    "from": "hr@payro1l.example",
+    "subject": "Test message 23",
     "rule": "MAL_ATTACH",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456260",
+    "ts": "2026-12-02T04:00:12.712957",
     "from": "it-support@fakecorp.com",
+    "subject": "Test message 24",
+    "rule": "PHISH_URL",
+    "action": "delivered",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712958",
+    "from": "trusted@partner.com",
+    "subject": "Test message 25",
+    "rule": "MAL_ATTACH",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712961",
+    "from": "trusted@partner.com",
     "subject": "Test message 28",
     "rule": "MAL_ATTACH",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456261",
-    "from": "it-support@fakecorp.com",
+    "ts": "2026-12-02T04:00:12.712962",
+    "from": "badguy@phish.com",
     "subject": "Test message 29",
-    "rule": "MAL_ATTACH",
+    "rule": "PHISH_URL",
     "action": "delivered",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456264",
-    "from": "hr@payro1l.example",
+    "ts": "2026-12-02T04:00:12.712964",
+    "from": "badguy@phish.com",
     "subject": "Test message 31",
     "rule": "MAL_ATTACH",
-    "action": "delivered",
+    "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456267",
-    "from": "hr@payro1l.example",
-    "subject": "Test message 33",
+    "ts": "2026-12-02T04:00:12.712965",
+    "from": "badguy@phish.com",
+    "subject": "Test message 32",
     "rule": "BEC_LIKE",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456271",
-    "from": "hr@payro1l.example",
-    "subject": "Test message 36",
-    "rule": "PHISH_URL",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456275",
-    "from": "hr@payro1l.example",
-    "subject": "Test message 40",
-    "rule": "MAL_ATTACH",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456276",
+    "ts": "2026-12-02T04:00:12.712969",
     "from": "it-support@fakecorp.com",
+    "subject": "Test message 36",
+    "rule": "BEC_LIKE",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712974",
+    "from": "badguy@phish.com",
     "subject": "Test message 41",
     "rule": "MAL_ATTACH",
-    "action": "delivered",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456278",
-    "from": "badguy@phish.com",
-    "subject": "Test message 43",
-    "rule": "PHISH_URL",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456279",
+    "ts": "2026-12-02T04:00:12.712975",
+    "from": "badguy@phish.com",
+    "subject": "Test message 42",
+    "rule": "MAL_ATTACH",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712976",
+    "from": "badguy@phish.com",
+    "subject": "Test message 43",
+    "rule": "BEC_LIKE",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712977",
     "from": "hr@payro1l.example",
     "subject": "Test message 44",
     "rule": "MAL_ATTACH",
-    "action": "delivered",
+    "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456285",
-    "from": "it-support@fakecorp.com",
-    "subject": "Test message 48",
+    "ts": "2026-12-02T04:00:12.712978",
+    "from": "trusted@partner.com",
+    "subject": "Test message 45",
     "rule": "PHISH_URL",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456289",
-    "from": "trusted@partner.com",
-    "subject": "Test message 52",
-    "rule": "BEC_LIKE",
+    "ts": "2026-12-02T04:00:12.712979",
+    "from": "it-support@fakecorp.com",
+    "subject": "Test message 46",
+    "rule": "PHISH_URL",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456293",
-    "from": "it-support@fakecorp.com",
-    "subject": "Test message 54",
+    "ts": "2026-12-02T04:00:12.712983",
+    "from": "hr@payro1l.example",
+    "subject": "Test message 48",
     "rule": "MAL_ATTACH",
     "action": "delivered",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456297",
+    "ts": "2026-12-02T04:00:12.712984",
+    "from": "trusted@partner.com",
+    "subject": "Test message 49",
+    "rule": "PHISH_URL",
+    "action": "delivered",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712989",
+    "from": "trusted@partner.com",
+    "subject": "Test message 53",
+    "rule": "MAL_ATTACH",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712991",
+    "from": "it-support@fakecorp.com",
+    "subject": "Test message 55",
+    "rule": "PHISH_URL",
+    "action": "delivered",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712993",
+    "from": "hr@payro1l.example",
+    "subject": "Test message 57",
+    "rule": "MAL_ATTACH",
+    "action": "delivered",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.712994",
     "from": "hr@payro1l.example",
     "subject": "Test message 58",
-    "rule": "BEC_LIKE",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456299",
-    "from": "badguy@phish.com",
-    "subject": "Test message 60",
-    "rule": "MAL_ATTACH",
-    "action": "delivered",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456301",
-    "from": "badguy@phish.com",
-    "subject": "Test message 62",
     "rule": "PHISH_URL",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456305",
-    "from": "badguy@phish.com",
-    "subject": "Test message 66",
-    "rule": "MAL_ATTACH",
-    "action": "delivered",
+    "ts": "2026-12-02T04:00:12.712996",
+    "from": "trusted@partner.com",
+    "subject": "Test message 60",
+    "rule": "PHISH_URL",
+    "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456306",
-    "from": "it-support@fakecorp.com",
+    "ts": "2026-12-02T04:00:12.713000",
+    "from": "hr@payro1l.example",
+    "subject": "Test message 64",
+    "rule": "MAL_ATTACH",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713001",
+    "from": "badguy@phish.com",
+    "subject": "Test message 65",
+    "rule": "BEC_LIKE",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713003",
+    "from": "hr@payro1l.example",
     "subject": "Test message 67",
     "rule": "MAL_ATTACH",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456308",
+    "ts": "2026-12-02T04:00:12.713004",
     "from": "hr@payro1l.example",
     "subject": "Test message 69",
-    "rule": "PHISH_URL",
-    "action": "delivered",
+    "rule": "MAL_ATTACH",
+    "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456311",
+    "ts": "2026-12-02T04:00:12.713007",
     "from": "it-support@fakecorp.com",
     "subject": "Test message 72",
     "rule": "PHISH_URL",
@@ -256,98 +280,106 @@
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456312",
-    "from": "trusted@partner.com",
+    "ts": "2026-12-02T04:00:12.713008",
+    "from": "it-support@fakecorp.com",
     "subject": "Test message 73",
     "rule": "MAL_ATTACH",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456315",
+    "ts": "2026-12-02T04:00:12.713010",
+    "from": "badguy@phish.com",
+    "subject": "Test message 75",
+    "rule": "PHISH_URL",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713011",
     "from": "it-support@fakecorp.com",
     "subject": "Test message 76",
+    "rule": "PHISH_URL",
+    "action": "delivered",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713012",
+    "from": "it-support@fakecorp.com",
+    "subject": "Test message 77",
     "rule": "MAL_ATTACH",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456317",
-    "from": "hr@payro1l.example",
+    "ts": "2026-12-02T04:00:12.713013",
+    "from": "trusted@partner.com",
     "subject": "Test message 78",
-    "rule": "PHISH_URL",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456318",
-    "from": "it-support@fakecorp.com",
-    "subject": "Test message 79",
-    "rule": "PHISH_URL",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456319",
-    "from": "badguy@phish.com",
-    "subject": "Test message 80",
     "rule": "BEC_LIKE",
-    "action": "quarantined",
+    "action": "delivered",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456321",
-    "from": "badguy@phish.com",
+    "ts": "2026-12-02T04:00:12.713016",
+    "from": "trusted@partner.com",
     "subject": "Test message 82",
-    "rule": "PHISH_URL",
-    "action": "delivered",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456324",
-    "from": "it-support@fakecorp.com",
-    "subject": "Test message 85",
-    "rule": "BEC_LIKE",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456325",
-    "from": "it-support@fakecorp.com",
-    "subject": "Test message 86",
-    "rule": "PHISH_URL",
-    "action": "delivered",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456326",
-    "from": "hr@payro1l.example",
-    "subject": "Test message 87",
-    "rule": "BEC_LIKE",
-    "action": "quarantined",
-    "risk": "high"
-  },
-  {
-    "ts": "2026-11-30T19:58:14.456327",
-    "from": "badguy@phish.com",
-    "subject": "Test message 88",
     "rule": "MAL_ATTACH",
     "action": "delivered",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456333",
+    "ts": "2026-12-02T04:00:12.713017",
+    "from": "it-support@fakecorp.com",
+    "subject": "Test message 83",
+    "rule": "MAL_ATTACH",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713018",
     "from": "hr@payro1l.example",
-    "subject": "Test message 94",
+    "subject": "Test message 84",
+    "rule": "MAL_ATTACH",
+    "action": "delivered",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713019",
+    "from": "badguy@phish.com",
+    "subject": "Test message 85",
+    "rule": "PHISH_URL",
+    "action": "quarantined",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713024",
+    "from": "trusted@partner.com",
+    "subject": "Test message 90",
     "rule": "BEC_LIKE",
     "action": "quarantined",
     "risk": "high"
   },
   {
-    "ts": "2026-11-30T19:58:14.456335",
+    "ts": "2026-12-02T04:00:12.713029",
     "from": "it-support@fakecorp.com",
-    "subject": "Test message 96",
+    "subject": "Test message 95",
     "rule": "PHISH_URL",
+    "action": "delivered",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713029",
+    "from": "badguy@phish.com",
+    "subject": "Test message 96",
+    "rule": "MAL_ATTACH",
+    "action": "delivered",
+    "risk": "high"
+  },
+  {
+    "ts": "2026-12-02T04:00:12.713030",
+    "from": "badguy@phish.com",
+    "subject": "Test message 97",
+    "rule": "MAL_ATTACH",
     "action": "quarantined",
     "risk": "high"
   }
