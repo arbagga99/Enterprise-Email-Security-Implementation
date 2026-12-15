@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-13T22:37:29.300444",
+  "run_at": "2026-12-15T03:13:43.987739",
   "scanned_messages": 100,
-  "blocked_spam": 23,
+  "blocked_spam": 17,
   "blocked_phishing": 19,
-  "false_positives": 24,
+  "false_positives": 31,
   "top_rules": [
     [
-      "SPF_FAIL",
+      "DMARC_FAIL",
       23
     ],
     [
@@ -14,34 +14,34 @@
       19
     ],
     [
-      "BEC_LIKE",
+      "SPF_FAIL",
       17
     ],
     [
       "CLEAN",
-      15
+      16
     ],
     [
-      "DMARC_FAIL",
+      "MAL_ATTACH",
       13
     ]
   ],
   "top_senders": [
     [
-      "hr@payro1l.example",
-      27
+      "trusted@partner.com",
+      31
     ],
     [
       "it-support@fakecorp.com",
       25
     ],
     [
-      "trusted@partner.com",
-      24
+      "badguy@phish.com",
+      23
     ],
     [
-      "badguy@phish.com",
-      24
+      "hr@payro1l.example",
+      21
     ]
   ]
 }
